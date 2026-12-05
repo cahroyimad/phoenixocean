@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phoenix Ocean Films – Free AI short films on data, cloud and AI</title>
+<meta name="description" content="Free short films from Phoenix Ocean about data pipelines, cloud, AI agents, security and web applications. No sign-up. Byblos, Lebanon.">
+<link rel="canonical" href="https://phoenixocean.net/films">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://phoenixocean.net/films">
+<meta property="og:title" content="Phoenix Ocean Films – free short films">
+<meta property="og:description" content="Free short films about data, cloud, AI and security. No sign-up.">
+<meta property="og:image" content="https://phoenixocean.net/assets/new-era-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0F172A}
+a{color:#67E8F9;text-decoration:none}a:hover{color:#A5F3FC}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
+@media (max-width:640px){h1{font-size:32px!important}}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #0F172A; color: #F8FAFC; font-family: Inter, system-ui, sans-serif">
+
+<header style="background: #0F172A; border-bottom: 1px solid #334155">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/" aria-label="Phoenix Ocean home" style="display: flex; align-items: center; gap: 12px; color: #F8FAFC"><span style="width: 52px; height: 52px; border-radius: 10px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><img src="/assets/logo-icon.png" alt="Phoenix Ocean logo" width="44" height="44" style="display: block"></span><span style="display: flex; flex-direction: column"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 19px; letter-spacing: 0.02em; color: #F8FAFC">Phoenix Ocean</span><span style="font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #67E8F9; margin-top: 2px">Engineering the future</span></span></a>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="#films" style="color: #CBD5E1">Films</a>
+<a href="/" style="color: #CBD5E1">Back to Phoenix Ocean</a>
+<a href="#about" style="color: #CBD5E1">About</a>
+<a href="#contact" style="color: #CBD5E1">Contact</a>
+</div>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 999 1 560px; min-width: 0">
+<video id="player" src="/assets/phoenix-ocean-new-era.mp4" poster="/assets/new-era-poster.jpg" controls playsinline preload="metadata" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; border: 1px solid #334155; background: #0B1220; display: block"></video>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; gap: 10px; font-size: 13px; font-weight: 600; color: #67E8F9; letter-spacing: 0.6px">
+<span id="cur-genre"></span><span style="color: #64748B">•</span><span id="cur-dur"></span>
+</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 44px; line-height: 1.1" id="cur-title"></h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #CBD5E1" id="cur-syn"></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+<button type="button" id="watch" style="background: #0E7490; color: #FFFFFF; border: none; border-radius: 10px; padding: 14px 24px; font-weight: 600; font-size: 15px; min-height: 48px; display: flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>Watch free
+</button>
+<a href="#films" style="border: 1px solid #475569; color: #F8FAFC; border-radius: 10px; padding: 14px 24px; font-weight: 600; font-size: 15px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center">More films</a>
+</div>
+<p style="margin: 4px 0 0; font-size: 13px; color: #94A3B8">Free • No sign-up • Made with AI</p>
+</div>
+</section>
+
+<section id="films" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 64px">
+<div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 28px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px" id="heading">All films</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px">
+<div id="cats" role="group" aria-label="Film categories" style="display: contents"></div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px">
+<div id="grid" style="display: contents"></div>
+<p id="soon" hidden style="flex: 1 1 100%; margin: 0; padding: 20px 24px; background: #1E293B; border: 1px solid #334155; border-radius: 12px; color: #CBD5E1; font-size: 16px"></p>
+</div>
+</section>
+
+<section id="about" style="background: #1E293B; border-top: 1px solid #334155; border-bottom: 1px solid #334155">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 320px">
+<h2 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 28px">Short films. Free to watch.</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #CBD5E1">Every film here is short, under 5 minutes, and free for everyone. Written, directed and produced by Roy Imad using AI tools for visuals, voices and sound.</p>
+</div>
+<div style="flex: 1 1 320px; display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 140px; background: #1E293B; border-radius: 12px; padding: 20px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; color: #67E8F9">Under 5 min</div><div style="font-size: 14px; color: #94A3B8; margin-top: 4px">per film</div></div>
+<div style="flex: 1 1 140px; background: #1E293B; border-radius: 12px; padding: 20px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; color: #67E8F9">Free</div><div style="font-size: 14px; color: #94A3B8; margin-top: 4px">no sign-up needed</div></div>
+</div>
+</div>
+</section>
+
+<footer id="contact" style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 56px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; font-size: 14px; color: #94A3B8">
+<div>© Phoenix Ocean · Engineering the Future</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
+<a href="mailto:roy@phoenixocean.net">roy@phoenixocean.net</a>
+
+</div>
+</footer>
+
+</div>
+<script>
+(function(){
+  var cats=[['all','All'],['compliance','Compliance'],['disaster-recovery','Disaster recovery'],['backup','Backup & recovery'],['deployments','Secure deployments'],['cloud-migration','Cloud migration'],['data-analytics','Data analytics'],['ai-agents','AI agents'],['erp','ERP'],['web-apps','Web applications'],['mathematics','Mathematics']];
+  var films=[
+    {title:'The New Era: data, cloud and AI',dur:'1:04',genre:'Data · Cloud · AI · Security',src:'/assets/phoenix-ocean-new-era.mp4',poster:'/assets/new-era-poster.jpg',syn:'Data flows through pipelines like ocean waves, into the cloud, through AI agents and secure, audit-ready systems that scale.',cats:['compliance','disaster-recovery','backup','cloud-migration','data-analytics','ai-agents','erp','web-apps']},
+    {title:'Engineering the future: AI and Cloud',dur:'0:25',genre:'AI · Cloud · Web apps',src:'/assets/phoenix-ocean-film.mp4',poster:'/assets/film-poster.jpg',syn:'AI and Cloud are rewriting how the world works: AI that works for you, cloud without downtime, and applications built to scale.',cats:['cloud-migration','data-analytics','ai-agents','web-apps']}
+  ];
+  var label=function(id){for(var i=0;i<cats.length;i++)if(cats[i][0]===id)return cats[i][1];return 'All';};
+  var cur=location.hash.replace('#','');if(!cats.some(function(c){return c[0]===cur;}))cur='all';
+  var player=document.getElementById('player');
+  function play(f,start){player.src=f.src;player.poster=f.poster;document.getElementById('cur-title').textContent=f.title;document.getElementById('cur-genre').textContent=f.genre;document.getElementById('cur-dur').textContent=f.dur;document.getElementById('cur-syn').textContent=f.syn;if(start){window.scrollTo({top:0,behavior:'smooth'});player.play().catch(function(){});}}
+  function render(){
+    var shown=cur==='all'?films:films.filter(function(f){return f.cats.indexOf(cur)>=0;});
+    document.getElementById('heading').textContent=cur==='all'?'All films':label(cur)+' films';
+    var cw=document.getElementById('cats');cw.innerHTML='';
+    cats.forEach(function(c){var b=document.createElement('button');b.type='button';b.textContent=c[1];var on=c[0]===cur;b.setAttribute('aria-pressed',on);
+      b.style.cssText='background:'+(on?'#0E7490':'transparent')+';color:'+(on?'#FFFFFF':'#CBD5E1')+';border:1px solid '+(on?'#0E7490':'#475569')+';border-radius:999px;padding:10px 18px;font-weight:600;min-height:44px;cursor:pointer;font:inherit;font-weight:600';
+      b.onclick=function(){cur=c[0];history.replaceState(null,'',c[0]==='all'?location.pathname:'#'+c[0]);render();};cw.appendChild(b);});
+    var g=document.getElementById('grid');g.innerHTML='';
+    shown.forEach(function(f){var b=document.createElement('button');b.type='button';
+      b.style.cssText='flex:1 1 300px;max-width:560px;min-width:0;text-align:left;background:transparent;padding:8px;border-radius:14px;border:2px solid transparent;cursor:pointer;font:inherit';
+      b.innerHTML='<div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#1E293B"><img src="'+f.poster+'" alt="" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:52px;height:52px;border-radius:50%;background:#0F172ACC;border:1px solid #67E8F9;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="#67E8F9" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span><span style="position:absolute;right:10px;bottom:10px;background:#0F172AE6;color:#F8FAFC;font-size:12px;padding:4px 8px;border-radius:6px">'+f.dur+'</span></div><div style="padding:14px 4px 4px;display:flex;flex-direction:column;gap:6px"><span style="font-family:\'Space Grotesk\',sans-serif;font-weight:700;font-size:18px;color:#F8FAFC"></span><span style="font-size:13px;color:#94A3B8"></span></div>';
+      var sp=b.querySelectorAll('div span');sp[sp.length-2].textContent=f.title;sp[sp.length-1].textContent=f.genre;
+      b.onclick=function(){play(f,true);};g.appendChild(b);});
+    var soon=document.getElementById('soon');
+    if(!shown.length){soon.hidden=false;soon.textContent=label(cur)+' films are coming soon. In the meantime, watch our featured film above.';}else soon.hidden=true;
+    play(shown[0]||films[0],false);
+  }
+  document.getElementById('watch').onclick=function(){window.scrollTo({top:0,behavior:'smooth'});player.play().catch(function(){});};
+  window.addEventListener('hashchange',function(){var h=location.hash.replace('#','');if(cats.some(function(c){return c[0]===h;})){cur=h;render();}});
+  render();
+})();
+</script>
+</body>
+</html>

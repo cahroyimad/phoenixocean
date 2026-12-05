@@ -23,7 +23,6 @@ Location: Byblos (Jbeil), Lebanon — sessions held on-site at client companies,
 - Mathematics lessons for school and university students, including Brevet and Bac preparation: $40 per 1-hour session; pack of 10 for $340 (15% off)
 - Agenda mathematics study: $300
 
-Full, current pricing is in the "Service models" section of the home page.
-
 ## Pages
-- [Home](https://phoenixocean.net/): all services, case study, pricing and contact
+- [Home](https://phoenixocean.net/): top ten services, data, schools, how we work and contact
+- [Films](https://phoenixocean.net/films): free short films on data, cloud, AI and security, filterable by service
