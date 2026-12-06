@@ -1,2 +1,9 @@
 [build]
   publish = "."
+
+# Film build sources are kept in the repo for version history, not served on the site
+[[redirects]]
+  from = "/film-sources/*"
+  to = "/404.html"
+  status = 404
+  force = true
