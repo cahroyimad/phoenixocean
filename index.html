@@ -85,29 +85,29 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 <div style="max-width: 1040px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 16px; text-align: center">
 <p style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #67E8F9; font-weight: 600">Watch · 1 minute · Sound on</p>
 <h2 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 40px">Engineering the future: the new era of AI and Cloud</h2>
-<div style="position: relative">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: flex-end"><button id="hero-sound" type="button" aria-label="Play the film with sound" style="visibility: hidden; display: inline-flex; align-items: center; gap: 8px; background: #0F172A; color: #F8FAFC; border: 1px solid #67E8F9; border-radius: 999px; padding: clamp(8px, 1vw, 12px) clamp(14px, 2vw, 22px); min-height: 44px; box-sizing: border-box; font-size: clamp(14px, 1.4vw, 16px); font-weight: 600; line-height: 1; cursor: pointer; white-space: nowrap"><svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="#67E8F9" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"></path></svg>Play with sound</button></div>
 <video id="hero-film" src="/assets/phoenix-ocean-new-era.mp4" poster="/assets/new-era-poster.jpg" playsinline controls preload="auto" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; border: 1px solid #1E293B; box-shadow: 0 20px 60px rgba(0,0,0,0.45); background: #0B1220; display: block"></video>
-<button id="hero-sound" type="button" aria-label="Play the film with sound" style="display: none; position: absolute; top: 16px; right: 16px; align-items: center; gap: 10px; background: rgba(11,18,32,0.82); color: #F8FAFC; border: 1px solid #67E8F9; border-radius: 999px; padding: 14px 24px; min-height: 48px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 30px rgba(0,0,0,0.5); backdrop-filter: blur(4px)"><svg width="20" height="20" viewBox="0 0 24 24" fill="#67E8F9" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"></path></svg>Play with sound</button>
 </div>
 <script>
 (function () {
   var v = document.getElementById('hero-film'), b = document.getElementById('hero-sound');
   if (!v || !b) return;
   function withSound() {
-    v.muted = false; v.loop = false; b.style.display = 'none';
+    v.muted = false; v.loop = false; b.style.visibility = 'hidden';
     try { v.currentTime = 0; } catch (e) {}
     var p = v.play(); if (p && p.catch) p.catch(function () {});
   }
   function silentPreview() {
-    v.muted = true; v.loop = true; b.style.display = 'flex';
+    v.muted = true; v.loop = true; b.style.visibility = 'visible';
     var p = v.play(); if (p && p.catch) p.catch(function () {});
   }
   // Try to start with sound; browsers that block sound get a muted preview and a "Play with sound" button.
   v.muted = false;
   var p = v.play();
-  if (p && p.then) { p.then(function () { b.style.display = 'none'; }).catch(silentPreview); }
+  if (p && p.then) { p.then(function () { b.style.visibility = 'hidden'; }).catch(silentPreview); }
   b.addEventListener('click', withSound);
-  v.addEventListener('volumechange', function () { if (!v.muted) { b.style.display = 'none'; v.loop = false; } });
+  v.addEventListener('volumechange', function () { if (!v.muted) { b.style.visibility = 'hidden'; v.loop = false; } });
 })();
 </script>
 </div>
