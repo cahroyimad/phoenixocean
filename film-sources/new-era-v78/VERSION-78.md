@@ -40,3 +40,27 @@ Sound
 
 ## Pauses (the timing Roy approved)
 Phoenix Ocean (60.4) → ~2.5 s music → Engineering the future (63.9) → ~5 s music → end (70.0).
+
+## Lebanese version 78
+
+Live file: `assets/phoenix-ocean-new-era-lebanese.mp4` (home page "Lebanese Play" button)
+Published: 7 Dec 2026 · 70 s · same picture, music, effects and timing as English v78
+Narrator: Roy Imad, recorded on an Infinix Note 50 (M4A, 44.1 kHz), one file per line, same file names.
+Built with `build_dub.py`: high-pass 80 Hz, −2 dB at 250 Hz, +2 dB at 3.5 kHz, compressor 2.5:1,
+silence trimmed (0.08 s before the first word, 0.30 s after the last), each line set to the English v78 loudness,
+then −3.3 dB (lines 1–7) and −4.0 dB (lines 8–9) for mono-to-stereo, voice limiter at −6 dBFS.
+Raw voice recordings are kept off this public repo.
+
+| Line | Lebanese speech (s) | Ends at (s) | Must end by (s) |
+|---|---|---|---|
+| 01_intro | 5.00 | 6.00 | 8.3 |
+| 02_data | 6.18 | 14.98 | 19.3 |
+| 03_cloud | 6.46 | 26.26 | 28.7 |
+| 04_ai | 5.34 | 34.54 | 37.7 |
+| 05_security | 5.74 | 43.94 | 47.3 |
+| 06_web_analytics | 3.82 | 51.62 | 55.5 |
+| 07_new_era | 2.20 | 58.20 | 59.0 |
+| 08_outro_C1 | 1.18 | 61.58 | 61.9 |
+| 08_outro_C2 | 1.58 | 65.48 | 65.9 |
+
+Loudness vs English v78 (LUFS): lines 1–7 within 0.3 dB; "Phoenix Ocean" −21.0 (EN −21.3); "Engineering the future" −24.3 (EN −24.4); whole film −20.0 (EN −20.0).
