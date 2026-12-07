@@ -1,7 +1,8 @@
-# Phoenix Ocean
+# Phoenix Ocean (Phoenix Ocean Lebanon)
 
 > Phoenix Ocean ("Engineering the Future") is a technology consulting, training and education service based in Byblos, Lebanon, founded by Roy Joseph Imad (22+ years in cloud, platform, infrastructure and data engineering; AWS Solutions Architect Professional, AWS Database Specialty, PMP, Oracle DBA Professional). It serves businesses across Lebanon with consulting and one-on-one training, and schools with mathematics education.
 
+Also known as: Phoenix Ocean Lebanon. Not related to the bulk carrier ship named PHOENIX OCEAN or to any shipping company.
 Website: https://phoenixocean.net/
 Email: roy@phoenixocean.net
 Phone / WhatsApp: +961 3 710 354
