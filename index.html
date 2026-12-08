@@ -180,11 +180,11 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 
 <section id="video" style="background: #0B1220; border-top: 1px solid #334155; border-bottom: 1px solid #334155">
 <div style="max-width: 1040px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 16px; text-align: center">
-<p style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #67E8F9; font-weight: 600">Watch · 1 minute · Sound on</p>
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #67E8F9; font-weight: 600">Watch · 1 minute · Tap Lebanese or English for sound</p>
 <h2 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 40px">Engineering the future: the new era of AI and Cloud</h2>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px"><button class="hero-lang" type="button" data-src="/assets/phoenix-ocean-new-era-lebanese.mp4" aria-pressed="false" aria-label="Play the film with Lebanese narration and sound" style="display: inline-flex; align-items: center; gap: 8px; background: #0F172A; color: #F8FAFC; border: 1px solid #67E8F9; border-radius: 999px; padding: clamp(8px, 1vw, 12px) clamp(14px, 2vw, 22px); min-height: 44px; box-sizing: border-box; font-size: clamp(14px, 1.4vw, 16px); font-weight: 600; line-height: 1; cursor: pointer; white-space: nowrap"><svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"></path></svg>Lebanese Play</button><button class="hero-lang" type="button" data-src="/assets/phoenix-ocean-new-era.mp4" aria-pressed="false" aria-label="Play the film with English narration and sound" style="display: inline-flex; align-items: center; gap: 8px; background: #0F172A; color: #F8FAFC; border: 1px solid #67E8F9; border-radius: 999px; padding: clamp(8px, 1vw, 12px) clamp(14px, 2vw, 22px); min-height: 44px; box-sizing: border-box; font-size: clamp(14px, 1.4vw, 16px); font-weight: 600; line-height: 1; cursor: pointer; white-space: nowrap"><svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"></path></svg>English Play</button></div>
-<video id="hero-film" src="/assets/phoenix-ocean-new-era.mp4" poster="/assets/new-era-poster.jpg" playsinline controls preload="auto" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; border: 1px solid #1E293B; box-shadow: 0 20px 60px rgba(0,0,0,0.45); background: #0B1220; display: block"></video>
+<video id="hero-film" src="/assets/phoenix-ocean-new-era.mp4" poster="/assets/new-era-poster.jpg" muted autoplay loop playsinline controls preload="auto" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; border: 1px solid #1E293B; box-shadow: 0 20px 60px rgba(0,0,0,0.45); background: #0B1220; display: block"></video>
 </div>
 <script>
 (function () {
@@ -211,15 +211,9 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
     mark(b);
   }
   btns.forEach(function (b) { b.addEventListener('click', function () { playWithSound(b); }); });
-  // Try English with sound; where the browser blocks sound, play a muted preview until a button is pressed.
-  v.muted = false;
-  var p = v.play();
-  if (p && p.then) {
-    p.then(function () { mark(current()); }).catch(function () {
-      v.muted = true; v.loop = true; mark(null);
-      var q = v.play(); if (q && q.catch) q.catch(function () {});
-    });
-  }
+  // Muted by default: play a silent looping preview; sound starts only when Lebanese or English is clicked.
+  v.muted = true; v.loop = true; mark(null);
+  var p = v.play(); if (p && p.catch) p.catch(function () {});
   v.addEventListener('volumechange', function () { if (!v.muted) { v.loop = false; mark(current()); } else { mark(null); } });
 })();
 </script>
