@@ -143,8 +143,9 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 @media (max-width:640px){h1{font-size:38px!important}}
 
 /* ---- Phoenix glow style ---- */
-.po-frame{background:radial-gradient(ellipse 55% 38% at 76% 9%,rgba(37,99,235,.50),transparent 70%),radial-gradient(ellipse 50% 30% at 8% 4%,rgba(30,80,200,.28),transparent 70%),radial-gradient(ellipse 60% 30% at 20% 48%,rgba(30,80,200,.18),transparent 70%),radial-gradient(ellipse 70% 30% at 85% 70%,rgba(30,90,220,.18),transparent 70%),radial-gradient(ellipse 90% 30% at 50% 102%,rgba(30,90,220,.30),transparent 70%),linear-gradient(180deg,#0A2160 0%,#071848 14%,#061233 40%,#050C24 70%,#061535 100%)!important;padding:0 0 24px}
+.po-frame{background:radial-gradient(ellipse 120% 100% at 50% 50%,transparent 45%,rgba(2,5,16,.6) 100%),linear-gradient(180deg,#040D2A 0%,#050C24 40%,#040A1E 75%,#050F2A 100%)!important;padding:0 0 24px}
 .po-panel{box-sizing:border-box;position:relative;max-width:1240px!important;margin:0 auto!important;border:none!important;background:transparent!important;box-shadow:none!important}
+.po-panel::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 48% 44% at 50% 50%,rgba(37,99,235,.36),rgba(30,80,200,.12) 55%,transparent 78%)}
 .po-panel>*{position:relative;z-index:1}
 #top.po-panel{--glow:radial-gradient(ellipse 60% 70% at 72% 0%,rgba(46,140,255,.55),transparent 70%);padding-top:56px!important;padding-bottom:56px!important;margin-top:0!important}
 #video.po-panel{--glow:radial-gradient(ellipse 55% 60% at 50% 100%,rgba(40,130,240,.6),transparent 70%)}
