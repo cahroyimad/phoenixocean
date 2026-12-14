@@ -1,6 +1,6 @@
 # Phoenix Ocean (Phoenix Ocean Lebanon)
 
-> Phoenix Ocean ("Engineering the Future") is a technology consulting, training and education service based in Byblos, Lebanon, founded by Roy Joseph Imad (22+ years in cloud, platform, infrastructure and data engineering; AWS Solutions Architect Professional, AWS Database Specialty, PMP, Oracle DBA Professional). It serves businesses across Lebanon with consulting and one-on-one training, and schools with mathematics education.
+> Phoenix Ocean ("Engineering the Future") is a technology consulting and training service based in Byblos, Lebanon, founded by Roy Joseph Imad (25+ years in cloud, platform, infrastructure and data engineering; AWS Solutions Architect Professional, AWS Database Specialty, PMP, Oracle DBA Professional). It serves businesses across Lebanon with consulting and one-on-one training.
 
 Also known as: Phoenix Ocean Lebanon. Not related to the bulk carrier ship named PHOENIX OCEAN or to any shipping company.
 Website: https://phoenixocean.net/
@@ -20,10 +20,6 @@ Location: Byblos (Jbeil), Lebanon — sessions held on-site at client companies,
 - ERP implementation (Odoo, Oracle)
 - One-on-one training on AI engineering and design tools (e.g. Mermaid): $40/hour one-on-one, $20 per person per hour for small groups
 
-## Services for schools
-- Mathematics lessons for school and university students, including Brevet and Bac preparation: $40 per 1-hour session; pack of 10 for $340 (15% off)
-- Agenda mathematics study: $300
-
 ## Pages
-- [Home](https://phoenixocean.net/): top ten services, data, schools, how we work and contact
+- [Home](https://phoenixocean.net/): top services, data, how we work and contact
 - [Films](https://phoenixocean.net/films): free short films on data, cloud, AI and security, filterable by service
